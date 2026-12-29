@@ -1,0 +1,6 @@
+{
+  "name": "MediBook – ميدي بوك",
+  "description": "تطبيق حجز العيادات الطبية للبحث عن الأطباء، حجز المواعيد، إدارة حجوزات المرضى، ولوحة تحكم الطبيب والعيادة باللغتين العربية والإنجليزية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
